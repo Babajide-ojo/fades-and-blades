@@ -1,0 +1,52 @@
+.return-btn{
+    display: flex;
+    gap: 10px; /* space between the icon and the text */
+    background-color: rgb(228, 223, 223);
+    width: 120px;
+    height:40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    &:hover{
+        background-color: #000;
+        color: #fff;
+    }
+}
+
+.appointment-tabs{
+    display: flex;
+    gap: 10px;
+    height: fit-content;
+    background-color: rgb(219, 215, 215);
+    padding: 10px;
+    border-radius: 10px;
+    width: fit-content;
+}
+.appointment-tabs p{
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 0px;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    &:hover{
+        color: #000;
+        background-color: white;
+
+    }
+}
+
+.appointment-tabs .item-active{
+    background-color: white;
+    color: #000;
+}
+
+.appointment-tabs .item-past{
+    background-color: white;
+    color: #000;
+}
